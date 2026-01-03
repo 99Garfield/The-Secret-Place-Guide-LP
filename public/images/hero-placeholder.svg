@@ -1,0 +1,64 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark moody gradient background -->
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1F29;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0F1A42;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1B2D63;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFB940;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#FF9F1A;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="deepGlow" cx="30%" cy="70%" r="40%">
+      <stop offset="0%" style="stop-color:#253876;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#0F1A42;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="1200" height="600" fill="url(#heroGrad)"/>
+  <ellipse cx="600" cy="300" rx="400" ry="300" fill="url(#amberGlow)"/>
+  <ellipse cx="360" cy="420" rx="300" ry="250" fill="url(#deepGlow)"/>
+  
+  <!-- Coffee cup icon with amber glow -->
+  <g transform="translate(500, 220)">
+    <path d="M40 60 L40 140 Q40 160 60 160 L140 160 Q160 160 160 140 L160 60 Z" 
+          fill="#2D3540" opacity="0.8" stroke="#FFB940" stroke-width="2.5"/>
+    <path d="M170 80 Q190 80 190 100 Q190 120 170 120" 
+          fill="none" stroke="#FFB940" stroke-width="2.5" opacity="0.7"/>
+    <!-- Steam -->
+    <path d="M60 50 Q100 30 140 50" 
+          fill="none" stroke="#FFB940" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+    <path d="M70 45 Q105 25 135 45" 
+          fill="none" stroke="#FFB940" stroke-width="1.5" stroke-linecap="round" opacity="0.3"/>
+  </g>
+  
+  <!-- Open book/journal with dark pages -->
+  <g transform="translate(280, 300)">
+    <!-- Shadow under book -->
+    <ellipse cx="140" cy="105" rx="130" ry="10" fill="#0D1117" opacity="0.4"/>
+    
+    <!-- Left page -->
+    <rect x="0" y="0" width="140" height="100" rx="4" fill="#2D3540" stroke="#4A5562" stroke-width="2"/>
+    <line x1="20" y1="20" x2="120" y2="20" stroke="#7D8794" stroke-width="1.5" opacity="0.4"/>
+    <line x1="20" y1="35" x2="110" y2="35" stroke="#7D8794" stroke-width="1.5" opacity="0.4"/>
+    <line x1="20" y1="50" x2="115" y2="50" stroke="#7D8794" stroke-width="1.5" opacity="0.4"/>
+    <line x1="20" y1="65" x2="105" y2="65" stroke="#7D8794" stroke-width="1.5" opacity="0.4"/>
+    
+    <!-- Right page -->
+    <rect x="140" y="0" width="140" height="100" rx="4" fill="#3C4451" stroke="#4A5562" stroke-width="2"/>
+    <line x1="160" y1="20" x2="260" y2="20" stroke="#A8B0BC" stroke-width="1.5" opacity="0.5"/>
+    <line x1="160" y1="35" x2="250" y2="35" stroke="#A8B0BC" stroke-width="1.5" opacity="0.5"/>
+    <line x1="160" y1="50" x2="255" y2="50" stroke="#A8B0BC" stroke-width="1.5" opacity="0.5"/>
+    <line x1="160" y1="65" x2="245" y2="65" stroke="#A8B0BC" stroke-width="1.5" opacity="0.5"/>
+    
+    <!-- Amber bookmark -->
+    <rect x="130" y="-5" width="20" height="50" fill="#FFB940" opacity="0.7"/>
+  </g>
+  
+  <!-- Text overlay with amber glow -->
+  <text x="600" y="500" font-family="system-ui, sans-serif" font-size="24" fill="#FFB940" text-anchor="middle" opacity="0.6" font-weight="500">
+    Coffee • Journal • Jesus
+  </text>
+</svg>
+

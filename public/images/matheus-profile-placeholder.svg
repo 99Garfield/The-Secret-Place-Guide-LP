@@ -1,0 +1,31 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="profileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#384D99;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1B2D63;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="amberHighlight" cx="50%" cy="40%">
+      <stop offset="0%" style="stop-color:#FFB940;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FF9F1A;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Circle background -->
+  <circle cx="100" cy="100" r="100" fill="url(#profileGrad)"/>
+  <circle cx="100" cy="80" r="80" fill="url(#amberHighlight)"/>
+  
+  <!-- Simple person silhouette -->
+  <g transform="translate(100, 100)">
+    <!-- Head -->
+    <circle cx="0" cy="-20" r="25" fill="#E8EAED" opacity="0.9"/>
+    <!-- Body -->
+    <path d="M-35 60 Q-35 20 -15 10 L15 10 Q35 20 35 60 L35 100 L-35 100 Z" 
+          fill="#D1D5DB" opacity="0.85"/>
+  </g>
+  
+  <!-- Friendly indicator -->
+  <text x="100" y="190" font-family="system-ui, sans-serif" font-size="12" fill="#FFB940" text-anchor="middle" opacity="0.8" font-weight="500">
+    Matheus
+  </text>
+</svg>
+
